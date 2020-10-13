@@ -1,6 +1,6 @@
 # Goal
 
-Deploy the first Baloise application in the HCL data center via v0.1 of the automated pipeline from source control ( Git ) to the production environment
+Deploy [corellia](https://github.com/baloise/corellia) as the first Baloise application in the HCL data center via v0.1 of the automated pipeline from source control ( Git ) to the production environment
 
 # Approach
 
