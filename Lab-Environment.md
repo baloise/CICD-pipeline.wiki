@@ -25,18 +25,14 @@
 
 # VM Requirement
 
-Pilot Application Name: Corelia
+Pilot Application: [Corelia](https://github.com/baloise/corellia)
 
 Number of VM’s needed: 2
-
-OS : RHEL ( Version >= 7 )
-
-Configuration (vCPU, memory (GB) of each VM: T-Shirt size small ( ~ 1 vCPU/4GB RAM )
-
-Jboss on webserver VM and Postgre database on DB VM
+* OS : RHEL ( Version >= 7 )
+* Configuration (vCPU, memory (GB) of each VM: T-Shirt size small ( ~ 1 vCPU/4GB RAM )
+* Jboss on webserver VM and Postgre database on DB VM
 
 VM’s needed for supporting components:
-
 * 2x MS-Windows Server for MyCloud
 * 1x Linux RedHat-based Server- AWX
 * 1x Linux RedHat-based Server for Nexus OSS
