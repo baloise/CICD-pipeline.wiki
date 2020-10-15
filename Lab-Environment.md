@@ -4,6 +4,16 @@
 
 * We will start with an [MVP](https://github.com/baloise/CICD-pipeline/wiki/CICD-pipeline-MVP) that can then be extended over the next few months to include more tooling and to showcase further automation. Initially we will be provisioning vSphere VMs running in the Labs private cloud. 
 
+# Q&A
+
+* For Ansible- Jboss and Postgres (2 use cases)- Basic installation required or any customization is required?
+  * N or N-1 version or rpms for jboss will be provided by Baloise
+  * Jboss version 7.3 will be used as per HLD
+* Is there any application requirement for LDAP or AD?
+  * Access for Baloise users through VPN- Baloise to confirm if they are able to access.
+  * Jan will check access through VPN
+
+
 # In scope 
 * In the Cloud
   * A source code repository. Our current expectation is Bitbucket will not be used. We will use a Baloise private GIThub account. Baloise will provide access to the repo and the code that they are prepared to share in our Labs environment. The Cloud Native Labs are supported by / accessed by non European (US and India based) resources. 
