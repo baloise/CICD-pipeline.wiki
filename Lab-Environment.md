@@ -12,6 +12,7 @@
 * Is there any application requirement for LDAP or AD?
   * Access for Baloise users through VPN- Baloise to confirm if they are able to access.
   * Jan will check access through VPN
+* What is the migration path towards Baloise private cloud?
 
 
 # In scope 
