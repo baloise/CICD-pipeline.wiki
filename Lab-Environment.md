@@ -18,7 +18,26 @@
 # Out of scope 
 * Service Now instance / integration
 * Prometheus (monitoring)
-ELK logging and dashboard
-Splunk Logging
-Open shift and any CI/CD related to containerisation / container repos / container deployment
-Provisioning VMs on public cloud or a second Labs site.
+* ELK logging and dashboard
+* Splunk Logging
+* Open shift and any CI/CD related to containerisation / container repos / container deployment
+* Provisioning VMs on public cloud or a second Labs site.
+
+# VM Requirement
+
+Pilot Application Name: Corelia
+
+Number of VM’s needed: 2
+
+OS : RHEL ( Version >= 7 )
+
+Configuration (vCPU, memory (GB) of each VM: T-Shirt size small ( ~ 1 vCPU/4GB RAM )
+
+Jboss on webserver VM and Postgre database on DB VM
+
+VM’s needed for supporting components:
+
+* 2x MS-Windows Server for MyCloud
+* 1x Linux RedHat-based Server- AWX
+* 1x Linux RedHat-based Server for Nexus OSS
+* 1x Linux RedHat-based Server for Jenkins
