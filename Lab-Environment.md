@@ -1,0 +1,24 @@
+# Objective
+
+* To create an environment in Cloud Native Lab for provisioning of infrastructure and applications for Baloise. The assumption is this will allow Baloise to try out CI/CD ahead of the completion of new data centres readiness. It is expected the environment will be needed until March/April 2021.
+
+* We will start with an [MVP](https://github.com/baloise/CICD-pipeline/wiki/CICD-pipeline-MVP) that can then be extended over the next few months to include more tooling and to showcase further automation. Initially we will be provisioning vSphere VMs running in the Labs private cloud. 
+
+# In scope 
+* In the Cloud
+  * A source code repository. Our current expectation is Bitbucket will not be used. We will use a Baloise private GIThub account. Baloise will provide access to the repo and the code that they are prepared to share in our Labs environment. The Cloud Native Labs are supported by / accessed by non European (US and India based) resources. 
+* Jira/concourse- Baloise owned – for running Kanban and storing documentation. Users named below will need access.
+* To be built by Developers-  Local IDE on Laptops for code edit/ commit to GitHub. (no assumption made on IDE)
+* To be deployed in the London Lab
+* Jenkins- Admin account needed for installing plugins 
+* MyCloud 
+* Ansible  / AWX (Ansible Tower)- VM will be provided 
+* The following MVP integration tooling will also be deployed: Nexus OSS—Needed for artifacts
+
+# Out of scope 
+* Service Now instance / integration
+* Prometheus (monitoring)
+ELK logging and dashboard
+Splunk Logging
+Open shift and any CI/CD related to containerisation / container repos / container deployment
+Provisioning VMs on public cloud or a second Labs site.
