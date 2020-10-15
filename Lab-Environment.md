@@ -37,3 +37,13 @@ VM’s needed for supporting components:
 * 1x Linux RedHat-based Server- AWX
 * 1x Linux RedHat-based Server for Nexus OSS
 * 1x Linux RedHat-based Server for Jenkins
+
+# Hardware Overview
+
+* Hardware 
+  * 14 CPU
+  * 32GB RAM
+  * 620GB SAN Storage
+* System
+  * VPN Juniper System
+  * Dell VxRail Cluster
