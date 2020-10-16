@@ -10,6 +10,7 @@ tbd
 tbd
 
 # [Gradle (Gradle Inc)](https://confluence.baloisenet.com/atlassian/pages/viewpage.action?pageId=2007895903)
+tbd
 
 # [Nexus Repository Manager OSS (Sonatype)](https://confluence.baloisenet.com/atlassian/pages/viewpage.action?pageId=1651705555)
 tbd
