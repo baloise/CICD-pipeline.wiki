@@ -4,7 +4,7 @@ Initial information on this page comes from the document [Baloise-CI-CD Lab Setu
 
 * To create an environment in Cloud Native Lab for provisioning of infrastructure and applications for Baloise. The assumption is this will allow Baloise to try out CI/CD ahead of the completion of new data centres readiness. It is expected the environment will be needed until March/April 2021.
 
-* We will start with an [MVP](https://github.com/baloise/CICD-pipeline/wiki/CICD-pipeline-MVP) that can then be extended over the next few months to include more tooling and to showcase further automation. Initially we will be provisioning vSphere VMs running in the Labs private cloud. 
+* We will start with an [[CICD-pipeline-MVP]] that can then be extended over the next few months to include more tooling and to showcase further automation. Initially we will be provisioning vSphere VMs running in the Labs private cloud. 
 
 # Q&A
 
@@ -24,7 +24,7 @@ Initial information on this page comes from the document [Baloise-CI-CD Lab Setu
 * To be built by Developers-  Local IDE on Laptops for code edit/ commit to GitHub. (no assumption made on IDE)
 * To be deployed in the London Lab
 * Jenkins- Admin account needed for installing plugins 
-* MyCloud 
+* [[MyCloud]]
 * Ansible  / AWX (Ansible Tower)- VM will be provided 
 * The following MVP integration tooling will also be deployed: Nexus OSS—Needed for artifacts
 
