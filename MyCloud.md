@@ -1,0 +1,1 @@
+For more information on MyCloud see [MyCloud_API Guide_V10.0_2020.pdf](https://confluence.baloisenet.com/atlassian/pages/worddav/preview.action?fileName=MyCloud_API+Guide_V10.0_2020.pdf&pageId=2074315163) (currently only accessible for Baloise employees)
