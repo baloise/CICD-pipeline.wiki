@@ -1,3 +1,5 @@
+Initial information on this page comes from the document [Baloise-CI-CD Lab Setup_15Oct2020.pptx](https://github.com/baloise/CICD-pipeline/blob/main/Baloise-CI-CD%20Lab%20Setup_15Oct2020.pptx)
+
 # Objective
 
 * To create an environment in Cloud Native Lab for provisioning of infrastructure and applications for Baloise. The assumption is this will allow Baloise to try out CI/CD ahead of the completion of new data centres readiness. It is expected the environment will be needed until March/April 2021.
