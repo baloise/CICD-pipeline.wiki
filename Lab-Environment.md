@@ -38,7 +38,7 @@ Initial information on this page comes from the document [Baloise-CI-CD Lab Setu
 
 # VM Requirement
 
-Pilot Application: [Corelia](https://github.com/baloise/corellia)
+Pilot Application: [Corellia](https://github.com/baloise/corellia)
 
 Number of VM’s needed: 2
 * OS : RHEL ( Version >= 7 )
