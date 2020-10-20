@@ -17,7 +17,8 @@ Initial information on this page comes from the document [Baloise-CI-CD Lab Setu
 * What is the migration path towards Baloise private cloud?
 * Is LDAP required for Corellia?
   * Not for now
-
+* Is Liima required
+  * Not for now
 
 # In scope 
 * In the Cloud
