@@ -4,6 +4,6 @@
   - [📗 Board](https://github.com/baloise/CICD-pipeline/projects/1)
   - [📗 Team](https://github.com/baloise/CICD-pipeline-private/blob/main/private/MyCloud_API%20Guide_V10.0_2020.pdf)
   - [📗 Toolstack AS IS](https://github.com/baloise/CICD-pipeline/wiki/Tool-stack)
-    - [📗 Toolstack AS IS 🇨🇭](https://github.com/baloise/CICD-pipeline/wiki/Tool-stack-AS-IS-in-CH)
+    - [📗 🇨🇭](https://github.com/baloise/CICD-pipeline/wiki/Tool-stack-AS-IS-in-CH)
   - [🛑 VPN](https://github.com/baloise/CICD-pipeline-private/blob/main/private/VPN.md)
   - [🛑 MyCloud API](https://github.com/baloise/CICD-pipeline-private/blob/main/private/MyCloud_API%20Guide_V10.0_2020.pdf)
