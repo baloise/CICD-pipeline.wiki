@@ -1,1 +1,0 @@
-see https://github.com/orgs/baloise/teams/cicd-pipeline/members

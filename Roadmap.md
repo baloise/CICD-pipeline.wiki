@@ -1,1 +1,0 @@
-see the [sprint planning](https://github.com/baloise/CICD-pipeline/milestones)
