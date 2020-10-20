@@ -1,5 +1,6 @@
 - **[📗 CICD pipeline MVP](https://github.com/baloise/CICD-pipeline/wiki/CICD-pipeline-MVP)**
   - [📗 Lab Environment](https://github.com/baloise/CICD-pipeline/wiki/Lab-Environment)
+    - [🛑 Lab Environment private](https://github.com/baloise/CICD-pipeline-private/blob/main/private/Lab-Environment.md)
   - [📗 Roadmap](https://github.com/baloise/CICD-pipeline/milestones)
   - [📗 Board](https://github.com/baloise/CICD-pipeline/projects/1)
   - [📗 Team](https://github.com/baloise/CICD-pipeline-private/blob/main/private/MyCloud_API%20Guide_V10.0_2020.pdf)
