@@ -15,6 +15,8 @@ Initial information on this page comes from the document [Baloise-CI-CD Lab Setu
   * Access for Baloise users through VPN- Baloise to confirm if they are able to access.
   * Jan will check access through VPN
 * What is the migration path towards Baloise private cloud?
+* Is LDAP required for Corellia?
+  * Not for now
 
 
 # In scope 
