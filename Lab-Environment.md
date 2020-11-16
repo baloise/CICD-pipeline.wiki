@@ -61,3 +61,8 @@ VM’s needed for supporting components:
 * System
   * VPN Juniper System
   * Dell VxRail Cluster
+
+# Public URLs Info#
+  * Jenkins# https://jenkinsbaloise.hclcnlabs.com   
+  * Nexus# https://nexusbaloise.hclcnlabs.com 
+  * App Server# https://corelliabaloise.hclcnlabs.com
