@@ -63,7 +63,7 @@ VM’s needed for supporting components:
   * Dell VxRail Cluster
 
 # Public URLs Info#
-  * MyCloud https://mycloudbaloise.hclcnlabs.com/
+  * MyCloud https://mycloudbaloise.hclcnlabs.com
   * Jenkins# https://jenkinsbaloise.hclcnlabs.com   
   * Nexus# https://nexusbaloise.hclcnlabs.com 
   * App Server# https://corelliabaloise.hclcnlabs.com
