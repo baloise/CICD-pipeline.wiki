@@ -64,6 +64,7 @@ VM’s needed for supporting components:
 
 # Public URLs Info#
   * MyCloud https://mycloudbaloise.hclcnlabs.com
+  * MyCloud API https://mycloudbaloise.hclcnlabs.com/WebAPI/
   * Jenkins# https://jenkinsbaloise.hclcnlabs.com   
   * Nexus# https://nexusbaloise.hclcnlabs.com 
   * App Server# https://corelliabaloise.hclcnlabs.com
