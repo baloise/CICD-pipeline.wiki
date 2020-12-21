@@ -68,3 +68,4 @@ VM’s needed for supporting components:
   * Jenkins# https://jenkinsbaloise.hclcnlabs.com   
   * Nexus# https://nexusbaloise.hclcnlabs.com 
   * App Server# https://corelliabaloise.hclcnlabs.com
+    * [Demo API](https://corelliabaloise.hclcnlabs.com/demo/api/hello/v1)
