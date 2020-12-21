@@ -69,3 +69,4 @@ VM’s needed for supporting components:
   * Nexus# https://nexusbaloise.hclcnlabs.com 
   * App Server# https://corelliabaloise.hclcnlabs.com
     * [Demo API](https://corelliabaloise.hclcnlabs.com/demo/api/hello/v1)
+    * [Petstore](https://corelliabaloise.hclcnlabs.com/petstoreee7-7.0/)
